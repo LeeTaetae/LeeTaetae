@@ -1,0 +1,17 @@
+{
+  "type": "normal",
+  "fileName": "profile-midnight-purple.svg",
+  "backgroundColor": "#0d1117",
+  "foregroundColor": "#E9D5FF",
+  "strongColor": "#C4B5FD",
+  "weakColor": "#635477",
+  "radarColor": "#A78BFA",
+  "growingAnimation": true,
+  "contribColors": [
+    "#191324",
+    "#39265B",
+    "#6846A5",
+    "#A78BFA",
+    "#E9D5FF"
+  ]
+}
